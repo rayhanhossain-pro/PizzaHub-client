@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function PaymentCancel(){return <main className="container-page grid min-h-screen place-items-center py-16 text-center"><div className="card max-w-xl p-10"><div className="text-5xl">↩️</div><h1 className="mt-5 text-3xl font-black">Checkout cancelled</h1><p className="muted mt-3">No Premium activation has been made. You can return to your subscription page whenever you're ready.</p><Link href="/dashboard/vendor/subscription" className="btn-primary mt-7">Back to subscription</Link></div></main>}
